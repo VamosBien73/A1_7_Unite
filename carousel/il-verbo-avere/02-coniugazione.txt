@@ -1,0 +1,35 @@
+# Sayfa 2 — Coniugazione (Çekim Tablosu)
+
+A vertical 1080x1350 (4:5) vintage Italian notebook page. Background is aged
+parchment cream paper with fine grain texture and soft vignette. A vertical green
+stripe runs down the far left edge and a vertical red stripe runs down the far
+right edge (Italian flag), each about 40px wide. Along the top edge there is a
+realistic gold spiral notebook binding with visible rings.
+
+At the top, a terracotta vintage serif headline reading exactly "CONIUGAZIONE —
+PRESENTE".
+
+Below it, a clean hand-drawn two-column table with thin dark ink rules, six rows.
+Left column in dark-ink serif, right column in green handwritten script. The rows
+read exactly:
+
+"io ho" — "ben sahibim"
+"tu hai" — "sen sahipsin"
+"lui / lei ha" — "o sahip"
+"noi abbiamo" — "biz sahibiz"
+"voi avete" — "siz sahipsiniz"
+"loro hanno" — "onlar sahip"
+
+Under the table, a small terracotta note box with a dashed border containing the
+dark-ink line reading exactly "Attenzione: la H non si pronuncia mai!" and beneath
+it in green script exactly "H harfi asla okunmaz".
+
+A faded ink illustration of an open vintage grammar book with a fountain pen
+resting on it in the bottom left. Tiny handwritten signature in the bottom right
+reading exactly "@VaBene_Campus".
+
+Style: retro educational poster, letterpress print, muted warm palette of
+terracotta, olive green, cream and deep ink blue. Generous spacing, crisp
+readable table, no clutter, no extra text beyond what is quoted.
+
+--ar 4:5 --style raw --v 6

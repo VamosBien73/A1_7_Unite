@@ -1,0 +1,30 @@
+# Sayfa 4 — Esempi
+
+A vertical 1080x1350 (4:5) vintage Italian notebook page. Background is aged
+parchment cream paper with fine grain texture and soft vignette. A vertical green
+stripe runs down the far left edge and a vertical red stripe runs down the far
+right edge (Italian flag), each about 40px wide. Along the top edge there is a
+realistic gold spiral notebook binding with visible rings.
+
+At the top, a terracotta vintage serif headline reading exactly "ESEMPI".
+
+Below it, five example cards, each a lightly tinted cream rectangle with a thin
+terracotta left border. Each card has an Italian sentence in dark-ink serif and,
+directly beneath, its Turkish translation in green handwritten script. The cards
+read exactly:
+
+"Ho un fratello e due sorelle." / "Bir erkek kardeşim ve iki kız kardeşim var."
+"Hai una penna, per favore?" / "Bir kalemin var mı, lütfen?"
+"Marco ha sempre fame." / "Marco'nun karnı hep açtır."
+"Abbiamo una Vespa rossa." / "Kırmızı bir Vespa'mız var."
+"Loro hanno molti amici a Milano." / "Onların Milano'da çok arkadaşı var."
+
+In the bottom right area, a faded ink illustration of a red Vespa parked beside a
+café table with two espresso cups. Tiny handwritten signature in the bottom right
+corner reading exactly "@VaBene_Campus".
+
+Style: retro educational poster, letterpress print, muted warm palette of
+terracotta, olive green, cream and deep ink blue. Consistent card spacing, high
+legibility, no clutter, no extra text beyond what is quoted.
+
+--ar 4:5 --style raw --v 6

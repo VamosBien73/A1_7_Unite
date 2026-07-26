@@ -1,0 +1,24 @@
+# Sayfa 1 — Hook + Başlık
+
+A vertical 1080x1350 (4:5) vintage Italian notebook page. Background is aged
+parchment cream paper with fine grain texture, subtle coffee stains and soft
+vignette. A vertical green stripe runs down the far left edge and a vertical red
+stripe runs down the far right edge (Italian flag), each about 40px wide. Along
+the top edge there is a realistic gold spiral notebook binding with visible rings.
+
+Centered composition. Large terracotta-colored vintage serif letterpress headline
+reading exactly "IL VERBO AVERE". Directly beneath it, in flowing green
+handwritten script, the Turkish line reading exactly "İtalyancanın en çok
+kullanılan fiili". Below that, a small dark-ink serif subtitle reading exactly
+"A1 · Lezione 1".
+
+In the lower third, a faded ink illustration of a vintage Vespa scooter carrying
+a basket of lemons, with a soft Duomo di Firenze silhouette in the far background.
+Small espresso cup doodle in the top right corner. In the bottom right corner, a
+tiny handwritten signature reading exactly "@VaBene_Campus".
+
+Style: retro educational poster, letterpress print, muted warm palette of
+terracotta, olive green, cream and deep ink blue. Clean margins, high legibility,
+no clutter, no extra text beyond what is quoted.
+
+--ar 4:5 --style raw --v 6

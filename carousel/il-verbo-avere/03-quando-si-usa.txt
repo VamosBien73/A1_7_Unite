@@ -1,0 +1,28 @@
+# Sayfa 3 — Quando si usa?
+
+A vertical 1080x1350 (4:5) vintage Italian notebook page. Background is aged
+parchment cream paper with fine grain texture and soft vignette. A vertical green
+stripe runs down the far left edge and a vertical red stripe runs down the far
+right edge (Italian flag), each about 40px wide. Along the top edge there is a
+realistic gold spiral notebook binding with visible rings.
+
+At the top, a terracotta vintage serif headline reading exactly "QUANDO SI USA?".
+
+Below it, four numbered blocks, each with a small faded ink icon on the left. Each
+block has an Italian line in dark-ink serif and a Turkish line beneath it in green
+handwritten script. The blocks read exactly:
+
+1. house icon — "Possesso: Ho una casa a Roma." / "Sahiplik bildirir"
+2. thermometer icon — "Sensazioni: Ho fame, ho sete, ho freddo." / "Açlık, susuzluk, üşüme"
+3. birthday cake icon — "Età: Ho venticinque anni." / "Yaş söylerken"
+4. clock icon — "Ausiliare: Ho mangiato la pizza." / "Geçmiş zamanda yardımcı fiil"
+
+In the bottom area, a faded ink illustration of a trattoria storefront with a
+striped awning and a hanging wooden sign. Tiny handwritten signature in the bottom
+right reading exactly "@VaBene_Campus".
+
+Style: retro educational poster, letterpress print, muted warm palette of
+terracotta, olive green, cream and deep ink blue. Even vertical rhythm between
+blocks, high legibility, no clutter, no extra text beyond what is quoted.
+
+--ar 4:5 --style raw --v 6
