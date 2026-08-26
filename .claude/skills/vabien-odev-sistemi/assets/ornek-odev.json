@@ -1,0 +1,146 @@
+{
+  "konu_baslik": "Pretérito Indefinido",
+  "konu_kodu": "PIND",
+  "seviye": "A2",
+  "dil": "es",
+  "sure_dakika": 60,
+  "skills": {
+    "duzenli":    {"ad": "Düzenli fiil çekimi",      "renk": "#2e8b57"},
+    "duzensiz":   {"ad": "Düzensiz fiiller",         "renk": "#c0392b"},
+    "zaman-zarf": {"ad": "Zaman ifadeleri",          "renk": "#d4a84b"},
+    "ayrim":      {"ad": "Indefinido / Imperfecto",  "renk": "#8e6bbf"},
+    "anlam":      {"ad": "Anlam ve kullanım",        "renk": "#3d8fbf"}
+  },
+  "questions": [
+    {"id":1,"skill":"duzenli","hint":"Doğru çekimi seç:","ctx":"Ayer por la mañana","text":"Yo <em>___</em> con mi profesora. (hablar)","options":["hablé","hablo","hablaba","hablaré"],"answer":0,"exp":"<strong>Hablé</strong> — -ar fiillerinde 1. tekil indefinido eki <strong>-é</strong>'dir. «Hablo» şimdiki zaman, «hablaba» imperfecto, «hablaré» gelecek zamandır."},
+    {"id":2,"skill":"duzenli","hint":"Doğru çekimi seç:","ctx":"El sábado pasado","text":"Nosotros <em>___</em> en un restaurante italiano. (comer)","options":["comemos","comíamos","comimos","comeremos"],"answer":2,"exp":"<strong>Comimos</strong> — -er fiillerinde 1. çoğul indefinido eki <strong>-imos</strong>'tur. Dikkat: «comemos» şimdiki zamandır, karıştırma."},
+    {"id":3,"skill":"duzenli","hint":"Doğru çekimi seç:","text":"¿Tú <em>___</em> para el examen la semana pasada? (estudiar)","options":["estudias","estudiaste","estudiabas","estudiarás"],"answer":1,"exp":"<strong>Estudiaste</strong> — -ar fiillerinde 2. tekil indefinido eki <strong>-aste</strong>'dir. «La semana pasada» bitmiş bir zaman dilimi olduğu için indefinido gerekir."},
+    {"id":4,"skill":"duzenli","hint":"Doğru çekimi seç:","text":"Ellos <em>___</em> en Madrid durante cinco años. (vivir)","options":["viven","vivían","vivirán","vivieron"],"answer":3,"exp":"<strong>Vivieron</strong> — «durante cinco años» süreyi sınırlar, yani eylem bitmiştir. -ir fiillerinde 3. çoğul eki <strong>-ieron</strong>'dur."},
+    {"id":5,"skill":"duzenli","hint":"Doğru çekimi seç:","ctx":"Anoche","text":"María <em>___</em> tres correos. (escribir)","options":["escribe","escribía","escribirá","escribió"],"answer":3,"exp":"<strong>Escribió</strong> — -ir fiillerinde 3. tekil indefinido eki <strong>-ió</strong>'dur. Vurgu işareti şart: «escribio» yanlış yazımdır."},
+    {"id":6,"skill":"duzenli","hint":"Doğru çekimi seç:","text":"Vosotros <em>___</em> mucho el mes pasado. (trabajar)","options":["trabajasteis","trabajáis","trabajabais","trabajaréis"],"answer":0,"exp":"<strong>Trabajasteis</strong> — 2. çoğul (vosotros) indefinido eki <strong>-asteis</strong>'tir. «Trabajáis» şimdiki, «trabajabais» imperfecto formudur."},
+    {"id":7,"skill":"duzenli","hint":"Doğru çekimi seç:","text":"Yo <em>___</em> demasiado café ayer. (beber)","options":["bebo","bebía","bebí","beberé"],"answer":2,"exp":"<strong>Bebí</strong> — -er fiillerinde 1. tekil indefinido eki <strong>-í</strong>'dir. «Ayer» kelimesi indefinido'yu zorunlu kılar."},
+    {"id":8,"skill":"duzenli","hint":"Doğru formu seç:","text":"«Cantar» fiilinin 3. tekil kişi (él) indefinido formu hangisidir?","options":["canta","cantó","cantaba","cantará"],"answer":1,"exp":"<strong>Cantó</strong> — -ar fiillerinde 3. tekil indefinido eki <strong>-ó</strong>'dur. Vurgusuz «canto» ise 1. tekil şimdiki zamandır; vurgu anlamı tamamen değiştirir."},
+    {"id":9,"skill":"duzenli","hint":"Doğru çekimi seç:","text":"Nosotros <em>___</em> español el año pasado. (aprender)","options":["aprendemos","aprendimos","aprendíamos","aprenderemos"],"answer":1,"exp":"<strong>Aprendimos</strong> — «el año pasado» bitmiş dönem, indefinido gerekir. -er fiillerinde 1. çoğul eki <strong>-imos</strong>'tur."},
+    {"id":10,"skill":"duzenli","hint":"Doğru çekimi seç:","text":"¿Quién <em>___</em> por teléfono esta mañana? (llamar)","options":["llama","llamaba","llamará","llamó"],"answer":3,"exp":"<strong>Llamó</strong> — «esta mañana» sabah bittiyse indefinido kullanılır. 3. tekil -ar eki <strong>-ó</strong>'dur."},
+
+    {"id":11,"skill":"duzensiz","hint":"Doğru çekimi seç:","ctx":"El año pasado","text":"Yo <em>___</em> a Barcelona con mi familia. (ir)","options":["fui","iba","voy","iré"],"answer":0,"exp":"<strong>Fui</strong> — «ir» fiili indefinido'da tamamen düzensizdir: fui, fuiste, fue, fuimos, fuisteis, fueron. Hiç vurgu işareti almaz."},
+    {"id":12,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Ayer ella <em>___</em> la comida para toda la familia. (hacer)","options":["hacía","hace","hizo","hará"],"answer":2,"exp":"<strong>Hizo</strong> — «hacer» düzensizdir: hice, hiciste, <strong>hizo</strong>… 3. tekilde c harfi <strong>z</strong>'ye döner ki /s/ sesi korunsun."},
+    {"id":13,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Nosotros <em>___</em> un problema con el coche. (tener)","options":["teníamos","tenemos","tuvimos","tendremos"],"answer":2,"exp":"<strong>Tuvimos</strong> — «tener» kökü indefinido'da <strong>tuv-</strong> olur: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron."},
+    {"id":14,"skill":"duzensiz","hint":"Doğru çekimi seç:","ctx":"Anoche a las diez","text":"¿Dónde <em>___</em> tú? (estar)","options":["estabas","estuviste","estás","estarás"],"answer":1,"exp":"<strong>Estuviste</strong> — «estar» kökü <strong>estuv-</strong>'dur. Belirli bir ana («a las diez») soruluyorsa indefinido kullanılır."},
+    {"id":15,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Ellos no <em>___</em> venir a la fiesta. (poder)","options":["pueden","podían","podrán","pudieron"],"answer":3,"exp":"<strong>Pudieron</strong> — «poder» kökü <strong>pud-</strong> olur: pude, pudiste, pudo, pudimos, pudisteis, pudieron."},
+    {"id":16,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Mi padre me <em>___</em> la verdad. (decir)","options":["dijo","decía","dice","dirá"],"answer":0,"exp":"<strong>Dijo</strong> — «decir» kökü <strong>dij-</strong>'dir. j ile biten köklerde 3. çoğul <strong>-eron</strong> alır: dijeron (dijieron DEĞİL)."},
+    {"id":17,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Ana <em>___</em> a casa muy tarde. (venir)","options":["vino","venía","viene","vendrá"],"answer":0,"exp":"<strong>Vino</strong> — «venir» kökü <strong>vin-</strong>'dir: vine, viniste, vino… «Vino» aynı zamanda «şarap» demektir; bağlam ayırt eder."},
+    {"id":18,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Yo <em>___</em> las llaves en la mesa. (poner)","options":["pongo","ponía","puse","pondré"],"answer":2,"exp":"<strong>Puse</strong> — «poner» kökü <strong>pus-</strong>'tur: puse, pusiste, puso, pusimos, pusisteis, pusieron."},
+    {"id":19,"skill":"duzensiz","hint":"Doğru formu seç:","text":"«Dar» fiilinin 3. tekil kişi indefinido formu hangisidir?","options":["daba","dio","da","dará"],"answer":1,"exp":"<strong>Dio</strong> — «dar» -ar fiili olmasına rağmen -er/-ir ekleri alır: di, diste, dio, dimos, disteis, dieron. Tek heceli olduğu için vurgu işareti almaz."},
+    {"id":20,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Nosotros <em>___</em> una película muy buena. (ver)","options":["vemos","veíamos","veremos","vimos"],"answer":3,"exp":"<strong>Vimos</strong> — «ver» de tek heceli formlar üretir: vi, viste, vio, vimos, visteis, vieron. Vurgu işareti yoktur."},
+    {"id":21,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"Ellos <em>___</em> el postre a la cena. (traer)","options":["traían","traen","traerán","trajeron"],"answer":3,"exp":"<strong>Trajeron</strong> — «traer» kökü <strong>traj-</strong>'dır. j'li köklerde 3. çoğul eki <strong>-eron</strong>'dur: trajeron (trajieron DEĞİL)."},
+    {"id":22,"skill":"duzensiz","hint":"Doğru çekimi seç:","text":"El camarero nos <em>___</em> perdón. (pedir)","options":["pidió","pedió","pedía","pide"],"answer":0,"exp":"<strong>Pidió</strong> — «pedir» gibi -ir fiillerinde 3. kişilerde kök e→i değişir: pedí, pediste, <strong>pidió</strong>, pedimos, pedisteis, <strong>pidieron</strong>. «Pedió» diye bir form yoktur."},
+
+    {"id":23,"skill":"zaman-zarf","hint":"Uygun olmayanı seç:","text":"Hangi zaman ifadesi pretérito indefinido ile birlikte <em>kullanılmaz</em>?","options":["ayer","el año pasado","todos los días","anoche"],"answer":2,"exp":"<strong>Todos los días</strong> (her gün) tekrarlanan alışkanlık bildirir, bu yüzden <strong>imperfecto</strong> ister. Diğer üçü bitmiş bir zaman noktası belirtir."},
+    {"id":24,"skill":"zaman-zarf","hint":"Boşluğu doldur:","text":"«<em>___</em> dos años viajé a Perú.»","options":["Desde","Hace","Durante","Ya"],"answer":1,"exp":"<strong>Hace</strong> + süre = «… önce». «Hace dos años» = iki yıl önce. «Desde» başlangıç noktası, «durante» süreklilik bildirir."},
+    {"id":25,"skill":"zaman-zarf","hint":"Anlamı seç:","text":"«Anteayer» ne demektir?","options":["Dün gece","Evvelki gün","Geçen hafta","Az önce"],"answer":1,"exp":"<strong>Anteayer</strong> = evvelki gün (dünden bir önceki gün). «Anoche» dün gece, «la semana pasada» geçen hafta demektir."},
+    {"id":26,"skill":"zaman-zarf","hint":"Doğru olanı seç:","text":"Hangisi geçmişte <em>bitmiş</em> bir zaman dilimi belirtir?","options":["siempre","normalmente","a menudo","el mes pasado"],"answer":3,"exp":"<strong>El mes pasado</strong> kapanmış bir dönemdir → indefinido. «Siempre», «normalmente», «a menudo» sıklık bildirir → imperfecto ile kullanılır."},
+    {"id":27,"skill":"zaman-zarf","hint":"Anlamı seç:","text":"«Anoche» hangi anlama gelir?","options":["Dün gece","Bu sabah","Yarın","Öğleden sonra"],"answer":0,"exp":"<strong>Anoche</strong> = dün gece. «Esta mañana» bu sabah, «mañana» yarın, «por la tarde» öğleden sonra demektir."},
+    {"id":28,"skill":"zaman-zarf","hint":"Zamanı tanı:","text":"«En 1998 nací en Estambul.» cümlesinde hangi zaman kullanılmıştır?","options":["Presente","Imperfecto","Indefinido","Futuro"],"answer":2,"exp":"<strong>Indefinido</strong> — «nací», «nacer» fiilinin 1. tekil indefinido formudur. Belirli bir yıl verildiğinde eylem bitmiştir."},
+
+    {"id":29,"skill":"ayrim","hint":"Doğru zamanı seç:","text":"«Cuando <em>___</em> pequeño, jugaba al fútbol todos los días.» (ser)","options":["fui","he sido","era","seré"],"answer":2,"exp":"<strong>Era</strong> — geçmişteki bir <em>durumu/betimlemeyi</em> anlatır, bu yüzden imperfecto gerekir. «Fui» bitmiş bir olayı işaret ederdi."},
+    {"id":30,"skill":"ayrim","hint":"Doğru zamanı seç:","text":"«Ayer <em>___</em> a las siete y salí de casa.» (levantarse)","options":["me levantaba","me levanté","me levanto","me levantaré"],"answer":1,"exp":"<strong>Me levanté</strong> — belirli bir saatte («a las siete») olup biten tek seferlik eylem → indefinido. Ardından gelen «salí» de aynı zamandadır."},
+    {"id":31,"skill":"ayrim","hint":"Doğru zamanı seç:","text":"«Mientras yo <em>___</em> , sonó el teléfono.» (dormir)","options":["dormí","he dormido","dormiré","dormía"],"answer":3,"exp":"<strong>Dormía</strong> — «mientras» süregelen bir arka plan eylemi kurar → imperfecto. Onu kesen «sonó» ise indefinido'dur."},
+    {"id":32,"skill":"ayrim","hint":"Kuralı seç:","text":"İki geçmiş eylemden biri diğerini kesiyorsa, <em>kesilen</em> (arka plandaki) eylem hangi zamandadır?","options":["Imperfecto","Indefinido","Futuro","Presente"],"answer":0,"exp":"<strong>Imperfecto</strong> arka planı kurar (devam eden durum), <strong>indefinido</strong> ise onu kesen olayı anlatır. Örn: «Dormía (arka plan) cuando sonó (kesen) el teléfono.»"},
+    {"id":33,"skill":"ayrim","hint":"Doğru zamanı seç:","text":"«De niño siempre <em>___</em> a la playa en verano.» (ir)","options":["iba","fui","voy","iré"],"answer":0,"exp":"<strong>Iba</strong> — «de niño» + «siempre» geçmişte tekrarlanan alışkanlık bildirir → imperfecto. «Fui» tek bir sefer anlamına gelirdi."},
+    {"id":34,"skill":"ayrim","hint":"Doğru zamanı seç:","text":"«La casa <em>___</em> grande y <em>___</em> un jardín precioso.» — Betimleme hangi zamandadır?","options":["fue / tuvo","ha sido / ha tenido","era / tenía","será / tendrá"],"answer":2,"exp":"<strong>Era / tenía</strong> — geçmişte nesne, kişi ve yer <em>betimlemeleri</em> daima imperfecto ile yapılır. Betimleme bir olay değil, bir durumdur."},
+    {"id":35,"skill":"ayrim","hint":"Kuralı seç:","text":"Aşağıdakilerden hangisi <em>indefinido</em> kullanımını gerektirir?","options":["Geçmişte tekrarlanan alışkanlık","Geçmişte belirli bir anda bitmiş olay","Geçmişte süregelen bir durum","Geçmişteki bir betimleme"],"answer":1,"exp":"<strong>Belirli bir anda bitmiş olay</strong> → indefinido. Diğer üç seçenek (alışkanlık, süregelen durum, betimleme) imperfecto alanına girer."},
+
+    {"id":36,"skill":"anlam","hint":"Doğru olanı seç:","text":"«Fue» hangi <em>iki</em> fiilin indefinido formudur?","options":["hacer y tener","estar y poder","decir y venir","ser e ir"],"answer":3,"exp":"<strong>Ser</strong> ve <strong>ir</strong> indefinido'da tamamen aynı çekilir: fui, fuiste, fue… Hangisi olduğunu yalnızca bağlam belirler: «Fue médico» (doktordu) / «Fue a Madrid» (Madrid'e gitti)."},
+    {"id":37,"skill":"anlam","hint":"Doğru açıklamayı seç:","text":"«Hizo» formunda neden <em>z</em> harfi vardır?","options":["«Haber» fiilinden geldiği için","Düzensizlik rastgeledir, kuralı yoktur","c → s dönüşümü kuralı gereği","«Hacer»in /s/ sesini korumak için c → z olur"],"answer":3,"exp":"İspanyolca'da <strong>c</strong> harfi yalnızca e ve i önünde /s/ okunur. «Hico» yazılsaydı /k/ okunurdu; ses korunsun diye <strong>hizo</strong> yazılır. Aynı mantık «empecé», «busqué» formlarında da işler."},
+    {"id":38,"skill":"anlam","hint":"Çeviriyi seç:","text":"«Tuvimos que salir temprano.» cümlesinin Türkçesi hangisidir?","options":["Erken çıkmak zorunda kaldık","Erken çıkmak istedik","Erken çıkabildik","Erken çıkacağız"],"answer":0,"exp":"<strong>Tener que + mastar</strong> = «-mek zorunda olmak». İndefinido'da «tuvimos que» → zorunda kaldık. «Quisimos» isterdik, «pudimos» yapabildik demektir."},
+    {"id":39,"skill":"anlam","hint":"Doğru açıklamayı seç:","text":"«Leyó» formunda neden <em>y</em> harfi vardır?","options":["«Leer» düzensiz bir fiil olduğu için","Vurgu kuralı y harfini zorunlu kıldığı için","İki sesli harf arasında kalan i, y'ye dönüştüğü için","Yazım hatasıdır, doğrusu «leió»dur"],"answer":2,"exp":"<strong>Leer, creer, oír, caer</strong> gibi fiillerde kök sesli ile ek sesli yan yana gelir; aradaki <strong>i → y</strong> olur: leyó, leyeron; creyó, creyeron. Diğer kişiler düzenlidir: leí, leíste."},
+    {"id":40,"skill":"anlam","hint":"Uygun cevabı seç:","text":"«¿Qué hiciste el fin de semana?» sorusuna hangi cevap uygundur?","options":["Voy al cine","Fui al cine con mis amigos","Iba al cine","Iré al cine"],"answer":1,"exp":"Soru indefinido ile sorulmuş («hiciste»), cevap da indefinido olmalı: <strong>Fui al cine</strong>. «Iba» alışkanlık, «voy» şimdiki zaman, «iré» gelecek zaman bildirir."}
+  ],
+  "kagit": {
+    "ozet": [
+      "Pretérito indefinido, geçmişte <b>başlamış ve bitmiş</b> olayları anlatmak için kullanılır. Türkçedeki «-dı/-di» geçmiş zamanına en yakın karşılıktır: «Dün sinemaya gittim», «Geçen yıl İspanya'ya gittik».",
+      "Bu zaman, olayın ne zaman bittiğinin belli olduğu durumlarda tercih edilir. Cümlede genellikle <b>ayer, anoche, la semana pasada, el año pasado, en 2010, hace dos años</b> gibi bitmiş bir zaman dilimi belirten ifadeler bulunur.",
+      "Imperfecto ile karıştırmamak önemlidir: indefinido <b>olayı</b> anlatır, imperfecto ise <b>durumu, alışkanlığı ve betimlemeyi</b> anlatır. «Ayer comí paella» (dün paella yedim — olay) / «De niño comía paella todos los domingos» (çocukken her pazar paella yerdim — alışkanlık)."
+    ],
+    "kural_kutusu": "UNUTMA: 1. ve 3. tekil kişilerde vurgu işareti (tilde) zorunludur — hablé, habló. Vurgu düşerse anlam değişir: «hablo» = konuşuyorum (şimdiki zaman), «habló» = konuştu (geçmiş zaman).",
+    "tablolar": [
+      {
+        "baslik": "Düzenli fiil çekimi",
+        "headers": ["Kişi", "HABLAR", "COMER", "VIVIR"],
+        "rows": [
+          ["yo", "hablé", "comí", "viví"],
+          ["tú", "hablaste", "comiste", "viviste"],
+          ["él / ella", "habló", "comió", "vivió"],
+          ["nosotros", "hablamos", "comimos", "vivimos"],
+          ["vosotros", "hablasteis", "comisteis", "vivisteis"],
+          ["ellos", "hablaron", "comieron", "vivieron"]
+        ]
+      },
+      {
+        "baslik": "Sık kullanılan düzensiz fiiller",
+        "headers": ["Fiil", "Kök", "yo", "él", "ellos"],
+        "rows": [
+          ["ser / ir", "fu-", "fui", "fue", "fueron"],
+          ["hacer", "hic-", "hice", "hizo", "hicieron"],
+          ["tener", "tuv-", "tuve", "tuvo", "tuvieron"],
+          ["estar", "estuv-", "estuve", "estuvo", "estuvieron"],
+          ["poder", "pud-", "pude", "pudo", "pudieron"],
+          ["decir", "dij-", "dije", "dijo", "dijeron"]
+        ]
+      }
+    ],
+    "alistirmalar": [
+      {
+        "tip": "bosluk",
+        "baslik": "Alıştırma 1: Boşlukları Doldur",
+        "maddeler": [
+          {"q": "El verano pasado nosotros ______ (viajar) a Sevilla.", "a": "viajamos"},
+          {"q": "Anoche mi hermana ______ (perder) las llaves.", "a": "perdió"},
+          {"q": "¿Tú ______ (recibir) mi mensaje ayer?", "a": "recibiste"},
+          {"q": "Los niños ______ (romper) la ventana el sábado.", "a": "rompieron"},
+          {"q": "Yo ______ (empezar) a trabajar en 2019.", "a": "empecé"},
+          {"q": "Vosotros ______ (llegar) muy tarde a la reunión.", "a": "llegasteis"},
+          {"q": "Mi abuela ______ (nacer) en un pueblo pequeño.", "a": "nació"},
+          {"q": "Nosotros no ______ (entender) la explicación.", "a": "entendimos"}
+        ]
+      },
+      {
+        "tip": "eslestirme",
+        "baslik": "Alıştırma 2: Fiili Doğru Formla Eşleştir",
+        "ciftler": [
+          {"sol": "ir (yo)", "sag": "fui"},
+          {"sol": "hacer (él)", "sag": "hizo"},
+          {"sol": "tener (nosotros)", "sag": "tuvimos"},
+          {"sol": "decir (ellos)", "sag": "dijeron"},
+          {"sol": "poner (yo)", "sag": "puse"},
+          {"sol": "traer (él)", "sag": "trajo"}
+        ]
+      },
+      {
+        "tip": "ceviri",
+        "baslik": "Alıştırma 3: İspanyolcaya Çevir",
+        "maddeler": [
+          {"q": "Dün akşam arkadaşlarımla sinemaya gittim.", "a": "Anoche fui al cine con mis amigos."},
+          {"q": "Geçen hafta çok çalıştık.", "a": "La semana pasada trabajamos mucho."},
+          {"q": "Annem bana gerçeği söyledi.", "a": "Mi madre me dijo la verdad."},
+          {"q": "İki yıl önce Madrid'de yaşadılar.", "a": "Hace dos años vivieron en Madrid."},
+          {"q": "Gelemedim çünkü hastaydım.", "a": "No pude venir porque estaba enfermo."},
+          {"q": "Kitabı masaya koydum.", "a": "Puse el libro en la mesa."}
+        ]
+      },
+      {
+        "tip": "dogru-yanlis",
+        "baslik": "Alıştırma 4: Doğru mu Yanlış mı?",
+        "maddeler": [
+          {"q": "«Ayer» kelimesi imperfecto ile kullanılır.", "a": false},
+          {"q": "«Fui» hem ser hem ir fiilinin formudur.", "a": true},
+          {"q": "«Hablo» ve «habló» aynı anlama gelir.", "a": false},
+          {"q": "Geçmişteki betimlemeler imperfecto ile yapılır.", "a": true},
+          {"q": "«Decir» fiilinin 3. çoğul formu «dijieron»dur.", "a": false},
+          {"q": "«Todos los días» ifadesi alışkanlık bildirir.", "a": true}
+        ]
+      }
+    ]
+  }
+}

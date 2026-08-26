@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{KONU_BASLIK}} — VaBien Akademi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a1628; --bg2:#132135; --card:rgba(255,255,255,.04);
+    --gold:#d4a84b; --gold-dim:rgba(212,168,75,.15);
+    --text:#f5f1e8; --dim:rgba(245,241,232,.55);
+    --ok:#2e8b57; --no:#c0392b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Nunito',sans-serif;background:linear-gradient(160deg,var(--bg) 0%,var(--bg2) 55%,#1a2c44 100%);color:var(--text);min-height:100vh;padding-bottom:48px}
+  h1,h2,.score-num{font-family:'Playfair Display',serif}
+
+  .hdr{position:sticky;top:0;z-index:50;padding:14px 20px;background:rgba(10,22,40,.85);backdrop-filter:blur(18px);border-bottom:1px solid rgba(212,168,75,.22)}
+  .hdr-in{max-width:840px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .brand{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;color:var(--gold);letter-spacing:.5px}
+  .brand small{display:block;font-family:'Nunito',sans-serif;font-size:10px;letter-spacing:2px;color:rgba(212,168,75,.6);text-transform:uppercase}
+  .timer{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:8px 16px;border-radius:10px;font-size:18px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+  .timer.warn{color:#e8a33d;border-color:rgba(232,163,61,.4)}
+  .timer.crit{color:var(--no);border-color:rgba(192,57,43,.5);animation:pulse 1s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  .wrap{max-width:840px;margin:0 auto;padding:24px 16px}
+  .hidden{display:none!important}
+
+  .start{text-align:center;padding:32px 16px;animation:fade .4s ease}
+  .start h1{color:var(--gold);font-size:28px;margin-bottom:10px}
+  .start .lvl{display:inline-block;margin:6px 0 18px;padding:4px 14px;border-radius:20px;background:var(--gold-dim);border:1px solid rgba(212,168,75,.35);color:var(--gold);font-size:12px;font-weight:800;letter-spacing:1px}
+  .start p{color:var(--dim);font-size:15px;margin-bottom:6px}
+  .meta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .meta div{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:12px 18px;min-width:96px}
+  .meta b{display:block;font-size:22px;color:var(--gold);font-weight:800}
+  .meta span{font-size:11px;color:var(--dim);letter-spacing:.5px}
+  .note{max-width:520px;margin:0 auto;font-size:13px;line-height:1.7;color:var(--dim);background:var(--card);border:1px solid rgba(255,255,255,.07);border-left:3px solid var(--gold);border-radius:10px;padding:14px 16px;text-align:left}
+  .btn{border:none;cursor:pointer;font-family:'Nunito',sans-serif;font-weight:800;border-radius:12px;transition:transform .18s,opacity .18s}
+  .btn:hover:not(:disabled){transform:scale(1.03)}
+  .btn:disabled{opacity:.35;cursor:default}
+  .btn-main{margin-top:26px;padding:15px 46px;background:linear-gradient(135deg,var(--gold),#b8892e);color:#0a1628;font-size:17px;letter-spacing:.5px}
+  .btn-ghost{padding:11px 22px;background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--dim);font-size:13px;font-weight:700}
+
+  .prog{margin-bottom:20px}
+  .prog-top{display:flex;justify-content:space-between;font-size:13px;color:var(--dim);margin-bottom:8px}
+  .bar{height:6px;background:rgba(255,255,255,.08);border-radius:3px;overflow:hidden}
+  .fill{height:100%;background:linear-gradient(90deg,var(--gold),#b8892e);border-radius:3px;transition:width .35s ease}
+
+  .q{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:24px;animation:fade .3s ease}
+  .q-top{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+  .q-no{width:30px;height:30px;border-radius:8px;background:var(--gold-dim);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex-shrink:0}
+  .q-hint{font-size:11px;color:var(--dim);font-weight:600}
+  .q-ctx{font-size:12.5px;color:var(--dim);margin-bottom:10px;padding:7px 12px;background:rgba(255,255,255,.03);border-left:3px solid rgba(212,168,75,.3);border-radius:7px;line-height:1.55}
+  .q-text{font-size:16.5px;font-weight:600;line-height:1.65;margin-bottom:16px}
+  .q-text em{color:var(--gold);font-style:normal;font-weight:800}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  @media(max-width:560px){.opts{grid-template-columns:1fr}}
+  .opt{padding:12px 15px;border-radius:11px;border:1.5px solid rgba(255,255,255,.11);background:rgba(255,255,255,.03);color:var(--text);font-size:14px;font-weight:600;font-family:'Nunito',sans-serif;cursor:pointer;transition:all .18s;text-align:left;display:flex;gap:10px;align-items:center}
+  .opt:hover:not(.locked){border-color:rgba(212,168,75,.45);background:rgba(212,168,75,.08)}
+  .opt .letter{width:22px;height:22px;border-radius:6px;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:var(--dim);flex-shrink:0}
+  /* Ödev modu: seçim yapılınca renk verilmez, sadece işaretlenir. Doğru/yanlış test bitince gösterilir. */
+  .opt.picked{border-color:var(--gold);background:var(--gold-dim)}
+  .opt.picked .letter{background:var(--gold);color:#0a1628}
+  .opt.locked{cursor:default}
+  .nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+  .btn-next{padding:13px 32px;background:linear-gradient(135deg,var(--gold),#b8892e);color:#0a1628;font-size:15px}
+
+  .res{background:var(--card);border:1px solid rgba(212,168,75,.25);border-radius:20px;padding:36px 24px;text-align:center;animation:fade .45s ease}
+  .circle{width:150px;height:150px;border-radius:50%;border:6px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 20px}
+  .score-num{font-size:38px;font-weight:900;color:var(--gold);line-height:1}
+  .circle span{font-size:12px;color:var(--dim);margin-top:4px}
+  .badge{font-size:21px;font-weight:800;margin-bottom:6px}
+  .res .took{font-size:13px;color:var(--dim);margin-bottom:26px}
+
+  .sec-title{font-family:'Playfair Display',serif;font-size:17px;color:var(--gold);text-align:left;margin:28px 0 12px;padding-bottom:7px;border-bottom:1px solid rgba(212,168,75,.22)}
+  .skill-row{display:flex;align-items:center;gap:12px;padding:11px 14px;background:rgba(255,255,255,.03);border-radius:10px;margin-bottom:7px;text-align:left}
+  .skill-row .nm{flex:1;font-size:13.5px;font-weight:700}
+  .skill-row .bar2{width:110px;height:6px;background:rgba(255,255,255,.09);border-radius:3px;overflow:hidden;flex-shrink:0}
+  .skill-row .bar2 i{display:block;height:100%;border-radius:3px}
+  .skill-row .pc{font-size:12.5px;font-weight:800;width:62px;text-align:right;flex-shrink:0;font-variant-numeric:tabular-nums}
+
+  .wrong{text-align:left;background:rgba(192,57,43,.06);border:1px solid rgba(192,57,43,.22);border-radius:12px;padding:15px 17px;margin-bottom:9px}
+  .wrong .wq{font-size:14px;font-weight:700;line-height:1.6;margin-bottom:9px}
+  .wrong .wq em{color:var(--gold);font-style:normal}
+  .wrong .line{font-size:13px;margin-bottom:5px;line-height:1.55}
+  .wrong .line b{font-weight:800}
+  .wrong .yours{color:#e08b80}
+  .wrong .right{color:#6cc48f}
+  .wrong .exp{font-size:12.5px;color:var(--dim);line-height:1.65;margin-top:9px;padding-top:9px;border-top:1px solid rgba(255,255,255,.08)}
+  .wrong .exp strong{color:var(--text)}
+
+  .codebox{margin:30px 0 8px;padding:20px;background:linear-gradient(135deg,rgba(212,168,75,.13),rgba(212,168,75,.05));border:1px solid rgba(212,168,75,.4);border-radius:16px}
+  .codebox h3{font-family:'Playfair Display',serif;font-size:16px;color:var(--gold);margin-bottom:6px}
+  .codebox p{font-size:12.5px;color:var(--dim);margin-bottom:14px;line-height:1.6}
+  .code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:15px;font-weight:700;letter-spacing:1px;color:var(--gold);background:rgba(10,22,40,.65);border:1px dashed rgba(212,168,75,.45);border-radius:10px;padding:14px 12px;word-break:break-all;line-height:1.5;user-select:all}
+  .copy{margin-top:12px;padding:11px 26px;background:var(--gold);color:#0a1628;font-size:14px}
+  .copy.done{background:var(--ok);color:#fff}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <div class="brand">VaBien Akademi<small>{{KONU_BASLIK}}</small></div>
+    <div class="timer hidden" id="timer">00:00</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ BAŞLANGIÇ ============ -->
+  <section id="start" class="start">
+    <h1>{{KONU_BASLIK}}</h1>
+    <div class="lvl">{{SEVIYE}}</div>
+    <p>Bu ödev testini bitirdiğinde bir <b>sonuç kodu</b> alacaksın.</p>
+    <p>Kodu öğretmenine gönder — nerede zorlandığını görecek.</p>
+
+    <div class="meta">
+      <div><b id="m-count">0</b><span>SORU</span></div>
+      <div><b>{{SURE_DAKIKA}}</b><span>DAKİKA</span></div>
+      <div><b>{{SEVIYE}}</b><span>SEVİYE</span></div>
+    </div>
+
+    <div class="note">
+      <b>Nasıl çalışır?</b><br>
+      • Her soruda tek bir şık seçersin, sonra “Sonraki” dersin.<br>
+      • Doğru mu yanlış mı yaptığını <b>test bitince</b> görürsün — bu bir ölçme testidir, alıştırma değil.<br>
+      • Süre dolarsa test kendiliğinden kapanır; boş bıraktıkların yanlış sayılır.<br>
+      • Sonunda çıkan kodu kopyalayıp öğretmenine gönder.
+    </div>
+
+    <button class="btn btn-main" id="btn-start">Teste Başla</button>
+  </section>
+
+  <!-- ============ TEST ============ -->
+  <section id="quiz" class="hidden">
+    <div class="prog">
+      <div class="prog-top"><span id="p-text">Soru 1 / 0</span><span id="p-ans">0 cevaplandı</span></div>
+      <div class="bar"><div class="fill" id="p-fill" style="width:0%"></div></div>
+    </div>
+    <div id="q-host"></div>
+    <div class="nav">
+      <button class="btn btn-ghost" id="btn-finish">Testi Bitir</button>
+      <button class="btn btn-next" id="btn-next" disabled>Sonraki Soru</button>
+    </div>
+  </section>
+
+  <!-- ============ SONUÇ ============ -->
+  <section id="result" class="hidden">
+    <div class="res">
+      <div class="circle"><div class="score-num" id="r-score">0/0</div><span id="r-pct">%0</span></div>
+      <div class="badge" id="r-badge"></div>
+      <div class="took" id="r-took"></div>
+
+      <div id="r-skills-wrap">
+        <div class="sec-title">Konu bazında</div>
+        <div id="r-skills"></div>
+      </div>
+
+      <div class="codebox">
+        <h3>📮 Sonuç Kodun</h3>
+        <p>Bu kodu kopyala ve öğretmenine gönder. Kodda adın yok — sadece skorun ve hangi soruları yanlış yaptığın var.</p>
+        <div class="code" id="r-code">—</div>
+        <button class="btn copy" id="btn-copy">Kodu Kopyala</button>
+      </div>
+
+      <div id="r-wrong-wrap">
+        <div class="sec-title">Yanlış yaptıkların ve açıklamaları</div>
+        <div id="r-wrong"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+/* =====================================================================
+   ÖDEV YAPILANDIRMASI — üretim sırasında doldurulur
+   ===================================================================== */
+const ODEV = {
+  lang:    "{{DIL}}",          // "es" | "it"
+  level:   "{{SEVIYE}}",       // "A1" | "A2" | "B1" | "B2"
+  topic:   "{{KONU_KODU}}",    // 4 hane, ör. "PIND"
+  minutes: {{SURE_DAKIKA}}
+};
+
+/* skill slug -> ekranda görünen ad + renk */
+const SKILLS = {{SKILL_ETIKETLERI}};
+
+/* Soru dizisi. Her sorunun `skill` etiketi ZORUNLU. */
+const SORULAR = {{SORULAR}};
+
+/* =====================================================================
+   SONUÇ KODU ÜRETECİ
+   scripts/sonuc_kodu.py ile birebir aynı çıktıyı verir.
+   BigInt zorunlu: 32'den fazla soruda `1 << n` 32-bit sınırında bozulur.
+   ===================================================================== */
+const VB_ALFABE = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+
+function vbB32(sayi, uzunluk){
+  let cikti = "";
+  for (let i = 0; i < uzunluk; i++){
+    cikti = VB_ALFABE[Number(sayi % 32n)] + cikti;
+    sayi = sayi / 32n;
+  }
+  return cikti;
+}
+function vbChecksum(govde){
+  let toplam = 0;
+  for (let i = 0; i < govde.length; i++) toplam += govde.charCodeAt(i) * (i + 1);
+  return vbB32(BigInt(toplam % 1024), 2);
+}
+function vbSonucKodu(cfg, total, yanlislar, dakika){
+  const benzersiz = [...new Set(yanlislar)].sort((a,b) => a - b);
+  let maske = 0n;
+  benzersiz.forEach(n => { maske |= 1n << BigInt(n - 1); });
+  const govde = [
+    "VB1",
+    cfg.lang.toUpperCase() + cfg.level.toUpperCase(),
+    cfg.topic.toUpperCase(),
+    (total - benzersiz.length) + "/" + total,
+    String(dakika),
+    vbB32(maske, Math.max(1, Math.ceil(total / 5)))
+  ].join("-");
+  return govde + "-" + vbChecksum(govde);
+}
+
+/* =====================================================================
+   TEST MANTIĞI
+   ===================================================================== */
+const HARF = ["A","B","C","D"];
+const el = id => document.getElementById(id);
+
+let indeks = 0;
+let secimler = new Array(SORULAR.length).fill(null);
+let kalanSaniye = ODEV.minutes * 60;
+let sayacId = null;
+let bittiMi = false;
+
+el("m-count").textContent = SORULAR.length;
+
+function sureYaz(){
+  const dk = Math.floor(kalanSaniye / 60), sn = kalanSaniye % 60;
+  const t = el("timer");
+  t.textContent = String(dk).padStart(2,"0") + ":" + String(sn).padStart(2,"0");
+  t.classList.toggle("warn", kalanSaniye <= 300 && kalanSaniye > 60);
+  t.classList.toggle("crit", kalanSaniye <= 60);
+}
+
+function basla(){
+  el("start").classList.add("hidden");
+  el("quiz").classList.remove("hidden");
+  el("timer").classList.remove("hidden");
+  sureYaz();
+  sayacId = setInterval(() => {
+    kalanSaniye--;
+    sureYaz();
+    if (kalanSaniye <= 0) bitir();
+  }, 1000);
+  ciz();
+}
+
+function ciz(){
+  const s = SORULAR[indeks];
+  const secili = secimler[indeks];
+
+  el("p-text").textContent = "Soru " + (indeks + 1) + " / " + SORULAR.length;
+  el("p-ans").textContent = secimler.filter(x => x !== null).length + " cevaplandı";
+  el("p-fill").style.width = ((indeks + 1) / SORULAR.length * 100) + "%";
+
+  const parcalar = [];
+  parcalar.push('<div class="q"><div class="q-top"><div class="q-no">' + (indeks + 1) + '</div>');
+  if (s.hint) parcalar.push('<div class="q-hint">' + s.hint + '</div>');
+  parcalar.push('</div>');
+  if (s.ctx) parcalar.push('<div class="q-ctx">' + s.ctx + '</div>');
+  parcalar.push('<div class="q-text">' + s.text + '</div><div class="opts">');
+  s.options.forEach((secenek, i) => {
+    const isaretli = secili === i ? " picked" : "";
+    parcalar.push(
+      '<button class="opt' + isaretli + '" data-i="' + i + '">' +
+      '<span class="letter">' + HARF[i] + '</span><span>' + secenek + '</span></button>'
+    );
+  });
+  parcalar.push('</div></div>');
+  el("q-host").innerHTML = parcalar.join("");
+
+  el("q-host").querySelectorAll(".opt").forEach(dugme => {
+    dugme.addEventListener("click", () => {
+      secimler[indeks] = Number(dugme.dataset.i);
+      ciz();
+    });
+  });
+
+  el("btn-next").disabled = secimler[indeks] === null;
+  el("btn-next").textContent = indeks === SORULAR.length - 1 ? "Bitir ve Kodu Al" : "Sonraki Soru";
+}
+
+function ileri(){
+  if (indeks === SORULAR.length - 1){ bitir(); return; }
+  indeks++;
+  ciz();
+}
+
+function bitir(){
+  if (bittiMi) return;
+  bittiMi = true;
+  clearInterval(sayacId);
+  el("timer").classList.add("hidden");
+  el("quiz").classList.add("hidden");
+  el("result").classList.remove("hidden");
+  window.scrollTo(0, 0);
+
+  const yanlislar = [];
+  SORULAR.forEach((s, i) => { if (secimler[i] !== s.answer) yanlislar.push(i + 1); });
+  const dogru = SORULAR.length - yanlislar.length;
+  const yuzde = Math.round(dogru / SORULAR.length * 100);
+  const gecenDk = Math.max(1, Math.round((ODEV.minutes * 60 - kalanSaniye) / 60));
+
+  el("r-score").textContent = dogru + "/" + SORULAR.length;
+  el("r-pct").textContent = "%" + yuzde;
+  el("r-badge").textContent =
+    yuzde >= 90 ? "🏆 Mükemmel!" :
+    yuzde >= 75 ? "⭐ Çok İyi!"  :
+    yuzde >= 60 ? "👍 İyi"       :
+    yuzde >= 40 ? "📚 Biraz daha çalışalım" : "💪 Tekrar deneyelim";
+  el("r-took").textContent = gecenDk + " dakikada tamamladın";
+
+  /* --- skill bazında dağılım --- */
+  const gruplar = {};
+  SORULAR.forEach((s, i) => {
+    const anahtar = s.skill || "genel";
+    if (!gruplar[anahtar]) gruplar[anahtar] = { dogru: 0, toplam: 0 };
+    gruplar[anahtar].toplam++;
+    if (secimler[i] === s.answer) gruplar[anahtar].dogru++;
+  });
+  const satirlar = Object.entries(gruplar).map(([anahtar, g]) => {
+    const pc = Math.round(g.dogru / g.toplam * 100);
+    const bilgi = SKILLS[anahtar] || { ad: anahtar, renk: "#d4a84b" };
+    const renk = pc >= 75 ? "#2e8b57" : pc >= 50 ? "#d4a84b" : "#c0392b";
+    return '<div class="skill-row"><span class="nm">' + bilgi.ad + '</span>' +
+           '<span class="bar2"><i style="width:' + pc + '%;background:' + renk + '"></i></span>' +
+           '<span class="pc" style="color:' + renk + '">' + g.dogru + '/' + g.toplam + '</span></div>';
+  });
+  el("r-skills").innerHTML = satirlar.join("");
+  el("r-skills-wrap").classList.toggle("hidden", Object.keys(gruplar).length < 2);
+
+  /* --- sonuç kodu --- */
+  const kod = vbSonucKodu(ODEV, SORULAR.length, yanlislar, gecenDk);
+  el("r-code").textContent = kod;
+
+  /* --- yanlışlar ve açıklamaları (ancak burada gösterilir) --- */
+  const kartlar = yanlislar.map(no => {
+    const s = SORULAR[no - 1];
+    const secili = secimler[no - 1];
+    const seninki = secili === null
+      ? "<i>boş bıraktın</i>"
+      : HARF[secili] + ") " + s.options[secili];
+    return '<div class="wrong"><div class="wq">' + no + '. ' + s.text + '</div>' +
+           '<div class="line yours"><b>Senin cevabın:</b> ' + seninki + '</div>' +
+           '<div class="line right"><b>Doğrusu:</b> ' + HARF[s.answer] + ') ' + s.options[s.answer] + '</div>' +
+           (s.exp ? '<div class="exp">' + s.exp + '</div>' : '') + '</div>';
+  });
+  el("r-wrong").innerHTML = kartlar.join("");
+  el("r-wrong-wrap").classList.toggle("hidden", yanlislar.length === 0);
+}
+
+async function kopyala(){
+  const dugme = el("btn-copy"), kod = el("r-code").textContent;
+  try {
+    await navigator.clipboard.writeText(kod);
+  } catch (hata) {
+    // clipboard API yoksa (eski tarayıcı, http) metni seçili bırak
+    const araliq = document.createRange();
+    araliq.selectNodeContents(el("r-code"));
+    const secim = window.getSelection();
+    secim.removeAllRanges();
+    secim.addRange(araliq);
+  }
+  dugme.textContent = "✓ Kopyalandı";
+  dugme.classList.add("done");
+  setTimeout(() => { dugme.textContent = "Kodu Kopyala"; dugme.classList.remove("done"); }, 2200);
+}
+
+el("btn-start").addEventListener("click", basla);
+el("btn-next").addEventListener("click", ileri);
+el("btn-finish").addEventListener("click", () => {
+  const bos = secimler.filter(x => x === null).length;
+  const uyari = bos > 0
+    ? bos + " soruyu boş bıraktın, bunlar yanlış sayılacak. Yine de bitirilsin mi?"
+    : "Testi bitirmek istediğine emin misin?";
+  if (confirm(uyari)) bitir();
+});
+el("btn-copy").addEventListener("click", kopyala);
+</script>
+</body>
+</html>
