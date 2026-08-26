@@ -143,6 +143,28 @@ Konu-slug Türkçe/İspanyolca özel karakter içermez; boşluklar tire olur (`p
 
 Bitince dosyaları kullanıcıya sun: claude.ai ortamında `present_files`, Claude Code ortamında `SendUserFile`.
 
+## Adım 6: Testi bağlantı olarak yayınla
+
+**Öğrenciye `.html` dosyası gönderme.** Telefonda çoğu zaman indirme olarak
+gelir ve açılmaz; öğrenci testi çözemez. Testin bir **bağlantısı** olmalı.
+
+```bash
+python3 scripts/artifact_uret.py \
+    --input odev/<slug>/01-ogrenci-testi.html \
+    --output <slug>.artifact.html \
+    --title "Passato Prossimo Testi"
+```
+
+Sonra bu dosyayı `Artifact` aracıyla yayınla. `--title` kısa ve konuya özgü
+bir ad olsun ("Passato Prossimo Testi"); marka adını başlığa ekleme, zaten
+sayfanın içinde var.
+
+Yayınlanan sayfa **varsayılan olarak özeldir**. Öğrencilerin çözebilmesi için
+kullanıcının sayfadaki paylaşım menüsünden bağlantıyı açması gerekir — bunu
+bağlantıyı verirken bir kez hatırlat.
+
+Cevap anahtarı ve çalışma kağıdı PDF olarak kalır; onlar yayınlanmaz.
+
 ---
 
 # MOD 2 — DEĞERLENDİRME
@@ -226,5 +248,6 @@ Marka kuralları `vabien-test-generator` skill'indeki `references/design-system.
 - [ ] A/B/C/D dağılımı dengeli mi (programatik doğrulandı mı)?
 - [ ] Öğrenci testi sonunda sonuç kodu üretiliyor mu?
 - [ ] Beş çıktı da üretildi mi?
+- [ ] Öğrenci testi bağlantı (Artifact) olarak yayınlandı mı?
 - [ ] Karakter setleri doğru görünüyor mu?
 - [ ] Dosyalar kullanıcıya sunuldu mu?
