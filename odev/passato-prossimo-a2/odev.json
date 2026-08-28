@@ -1,0 +1,159 @@
+{
+  "konu_baslik": "Passato Prossimo",
+  "konu_kodu": "PPRO",
+  "seviye": "A2",
+  "dil": "it",
+  "sure_dakika": 60,
+  "skills": {
+    "ausiliare":    {"ad": "Essere / avere seçimi",   "renk": "#c0392b"},
+    "part-regolare":{"ad": "Düzenli participio",      "renk": "#2e8b57"},
+    "part-irregolare":{"ad": "Düzensiz participio",   "renk": "#d4a84b"},
+    "accordo":      {"ad": "Participio uyumu",        "renk": "#8e6bbf"},
+    "anlam":        {"ad": "Anlam ve kullanım",       "renk": "#3d8fbf"}
+  },
+  "questions": [
+    {"id":1,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Ieri Marco <em>___</em> andato al cinema.","options":["è","ha","era","aveva"],"answer":0,"exp":"<strong>È andato</strong> — «andare» hareket bildiren bir fiildir, passato prossimo'da <strong>essere</strong> ile çekilir. «Ha andato» diye bir yapı yoktur."},
+    {"id":2,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Noi <em>___</em> mangiato una pizza buonissima.","options":["siamo","eravamo","abbiamo","avevamo"],"answer":2,"exp":"<strong>Abbiamo mangiato</strong> — «mangiare» geçişli bir fiildir (nesne alır: «una pizza»), bu yüzden <strong>avere</strong> ile çekilir."},
+    {"id":3,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Anna <em>___</em> partita per Roma stamattina.","options":["ha","è","aveva","era"],"answer":1,"exp":"<strong>È partita</strong> — «partire» yer değiştirme bildirir → essere. Ayrıca participio Anna ile uyum göstermiş: partit<strong>a</strong>."},
+    {"id":4,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Che cosa <em>___</em> fatto ieri sera? (tu)","options":["sei","eri","avevi","hai"],"answer":3,"exp":"<strong>Hai fatto</strong> — «fare» geçişli fiildir, avere ister. «Che cosa hai fatto?» İtalyancada en sık kullanılan geçmiş zaman sorusudur."},
+    {"id":5,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"I miei amici <em>___</em> arrivati in ritardo.","options":["hanno","avevano","erano","sono"],"answer":3,"exp":"<strong>Sono arrivati</strong> — «arrivare» hareket fiilidir → essere. Participio da özneyle uyumlu: arrivat<strong>i</strong> (eril çoğul)."},
+    {"id":6,"skill":"ausiliare","hint":"Doğru olanı seç:","text":"Aşağıdaki fiillerden hangisi passato prossimo'da <em>essere</em> ile çekilir?","options":["andare","mangiare","comprare","studiare"],"answer":0,"exp":"<strong>Andare</strong> hareket/yer değiştirme bildirdiği için essere alır. Diğer üçü geçişlidir (nesne alır) ve avere ile çekilir."},
+    {"id":7,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Io <em>___</em> dormito otto ore.","options":["sono","ero","ho","avevo"],"answer":2,"exp":"<strong>Ho dormito</strong> — «dormire» hareket bildirmez; geçişsiz olmasına rağmen avere ile çekilir. Yer değiştirme veya durum değişimi olmadığı sürece varsayılan yardımcı fiil <strong>avere</strong>'dir."},
+    {"id":8,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Loro <em>___</em> usciti presto di casa.","options":["hanno","sono","avevano","erano"],"answer":1,"exp":"<strong>Sono usciti</strong> — «uscire» (çıkmak) hareket fiilidir → essere. Karşıtı «entrare» de aynı şekilde essere alır."},
+    {"id":9,"skill":"ausiliare","hint":"Kuralı seç:","text":"Dönüşlü fiiller (verbi riflessivi) passato prossimo'da hangi yardımcı fiili alır?","options":["Her zaman avere","Her zaman essere","Fiile göre değişir","Yardımcı fiil almazlar"],"answer":1,"exp":"Dönüşlü fiiller <strong>istisnasız essere</strong> alır: mi sono alzato, ti sei lavato, si è vestita. Participio da özneyle uyum gösterir."},
+    {"id":10,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Voi <em>___</em> visto il film?","options":["siete","eravate","avevate","avete"],"answer":3,"exp":"<strong>Avete visto</strong> — «vedere» geçişlidir («il film» nesnedir) → avere. Participio değişmez kalır: visto."},
+    {"id":11,"skill":"ausiliare","hint":"Doğru yardımcı fiili seç:","text":"Mia sorella si <em>___</em> alzata alle sette.","options":["è","ha","era","aveva"],"answer":0,"exp":"<strong>Si è alzata</strong> — «alzarsi» dönüşlü fiildir → essere. Participio özneyle uyumlu: alzat<strong>a</strong> (dişil tekil)."},
+    {"id":12,"skill":"ausiliare","hint":"Doğru olanı seç:","text":"Aşağıdakilerden hangisi passato prossimo'da <em>avere</em> ile çekilir?","options":["nascere","rimanere","leggere","venire"],"answer":2,"exp":"<strong>Leggere</strong> geçişlidir (bir şey okunur) → avere. Nascere, rimanere ve venire ise essere alan fiiller listesindedir."},
+
+    {"id":13,"skill":"part-regolare","hint":"Doğru formu seç:","text":"«Parlare» fiilinin participio passato'su nedir?","options":["parlito","parluto","parlato","parlo"],"answer":2,"exp":"<strong>Parlato</strong> — -ARE ile biten düzenli fiiller participio'da <strong>-ato</strong> eki alır: parlare → parlato, guardare → guardato."},
+    {"id":14,"skill":"part-regolare","hint":"Doğru formu seç:","text":"«Credere» fiilinin participio passato'su nedir?","options":["credato","creduto","credito","creso"],"answer":1,"exp":"<strong>Creduto</strong> — -ERE ile biten düzenli fiiller <strong>-uto</strong> eki alır: credere → creduto, vendere → venduto."},
+    {"id":15,"skill":"part-regolare","hint":"Doğru formu seç:","text":"«Dormire» fiilinin participio passato'su nedir?","options":["dormato","dormuto","dormo","dormito"],"answer":3,"exp":"<strong>Dormito</strong> — -IRE ile biten düzenli fiiller <strong>-ito</strong> eki alır: dormire → dormito, capire → capito."},
+    {"id":16,"skill":"part-regolare","hint":"Kuralı seç:","text":"-ARE ile biten düzenli fiillerin participio eki hangisidir?","options":["-ato","-uto","-ito","-eto"],"answer":0,"exp":"<strong>-ato</strong>. Üç grubun ekleri şöyle ezberlenir: -ARE → -<strong>ato</strong>, -ERE → -<strong>uto</strong>, -IRE → -<strong>ito</strong>."},
+    {"id":17,"skill":"part-regolare","hint":"Doğru formu seç:","text":"Ieri ho <em>___</em> fino a tardi. (lavorare)","options":["lavorato","lavorito","lavoruto","lavorando"],"answer":0,"exp":"<strong>Lavorato</strong> — -are grubu, -ato eki. «Lavorando» ise gerundio'dur (çalışarak), participio değildir."},
+    {"id":18,"skill":"part-regolare","hint":"Doğru formu seç:","text":"Abbiamo <em>___</em> la macchina. (vendere)","options":["vendito","vendato","venduto","vendendo"],"answer":2,"exp":"<strong>Venduto</strong> — -ere grubu, -uto eki. Dikkat: -ere fiillerinde -ito değil <strong>-uto</strong> kullanılır."},
+    {"id":19,"skill":"part-regolare","hint":"Doğru formu seç:","text":"Hai <em>___</em> la lezione? (capire)","options":["capato","capito","caputo","capendo"],"answer":1,"exp":"<strong>Capito</strong> — -ire grubu, -ito eki. «Hai capito?» günlük konuşmada çok sık geçer."},
+    {"id":20,"skill":"part-regolare","hint":"Kuralı seç:","text":"-ERE ile biten düzenli fiillerin participio eki hangisidir?","options":["-ato","-ito","-eto","-uto"],"answer":3,"exp":"<strong>-uto</strong>: credere → creduto, vendere → venduto, ricevere → ricevuto. -ere grubu aynı zamanda en çok düzensiz participio üreten gruptur."},
+
+    {"id":21,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"«Fare» fiilinin participio passato'su nedir?","options":["fato","facuto","facito","fatto"],"answer":3,"exp":"<strong>Fatto</strong> — düzensizdir, kurala uymaz. «Ho fatto» (yaptım) en sık kullanılan passato prossimo kalıplarındandır."},
+    {"id":22,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"«Dire» fiilinin participio passato'su nedir?","options":["detto","dito","dicuto","dicato"],"answer":0,"exp":"<strong>Detto</strong> — düzensiz. «Il dito» ise «parmak» demektir, fiil formu değildir; karıştırmamak gerekir."},
+    {"id":23,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"Ho <em>___</em> un libro molto interessante. (leggere)","options":["leggiuto","legguto","letto","legato"],"answer":2,"exp":"<strong>Letto</strong> — düzensiz. Dikkat: «letto» aynı zamanda «yatak» anlamına gelir; hangisi olduğunu cümle belirler."},
+    {"id":24,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"«Scrivere» fiilinin participio passato'su nedir?","options":["scriveto","scritto","scriuto","scrivuto"],"answer":1,"exp":"<strong>Scritto</strong> — düzensiz. Aynı kalıbı izleyen fiiller: leggere → letto, dire → detto, fare → fatto."},
+    {"id":25,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"Ho <em>___</em> il treno delle otto. (prendere)","options":["prendito","preso","prenduto","prendato"],"answer":1,"exp":"<strong>Preso</strong> — düzensiz. Benzer biten fiiller: scendere → sceso, chiudere → chiuso, decidere → deciso."},
+    {"id":26,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"«Aprire» fiilinin participio passato'su nedir?","options":["aprito","apruto","apreto","aperto"],"answer":3,"exp":"<strong>Aperto</strong> — -ire grubunda olmasına rağmen düzensizdir. Aynı gruptan: offrire → offerto, soffrire → sofferto."},
+    {"id":27,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"Marco ha <em>___</em> le chiavi sul tavolo. (mettere)","options":["messo","metuto","mettito","metto"],"answer":0,"exp":"<strong>Messo</strong> — düzensiz. «Metto» ise şimdiki zaman 1. tekil kişidir (koyuyorum), participio değildir."},
+    {"id":28,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"«Rimanere» fiilinin participio passato'su nedir?","options":["rimanuto","rimanito","rimasto","rimaso"],"answer":2,"exp":"<strong>Rimasto</strong> — düzensiz. Ayrıca «rimanere» essere ile çekilir: sono rimasto / sono rimasta."},
+    {"id":29,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"Che cosa avete <em>___</em>? (bere)","options":["berito","beruto","bevuto","bevito"],"answer":2,"exp":"<strong>Bevuto</strong> — «bere» fiilinin kökü aslında «bev-»dir (bevo, beve), participio da bu kökten gelir."},
+    {"id":30,"skill":"part-irregolare","hint":"Doğru formu seç:","text":"«Chiudere» fiilinin participio passato'su nedir?","options":["chiuduto","chiuso","chiudito","chiuto"],"answer":1,"exp":"<strong>Chiuso</strong> — düzensiz. Karşıtı «aprire → aperto» ile birlikte ezberlenmesi kolaydır: aperto / chiuso."},
+
+    {"id":31,"skill":"accordo","hint":"Doğru formu seç:","ctx":"Maria = dişil, tekil","text":"Maria è <em>___</em> al mercato. (andare)","options":["andato","andati","andate","andata"],"answer":3,"exp":"<strong>Andata</strong> — essere ile çekilen fiillerde participio özneyle cinsiyet ve sayı bakımından uyum gösterir. Maria dişil tekil → -a."},
+    {"id":32,"skill":"accordo","hint":"Doğru formu seç:","ctx":"le ragazze = dişil, çoğul","text":"Le ragazze sono <em>___</em> ieri. (partire)","options":["partite","partiti","partito","partita"],"answer":0,"exp":"<strong>Partite</strong> — dişil çoğul özne → participio <strong>-e</strong> ile biter. Ekler: -o (eril tekil), -a (dişil tekil), -i (eril çoğul), -e (dişil çoğul)."},
+    {"id":33,"skill":"accordo","hint":"Doğru formu seç:","ctx":"i bambini = eril, çoğul","text":"I bambini sono <em>___</em> a casa. (tornare)","options":["tornati","tornate","tornato","tornata"],"answer":0,"exp":"<strong>Tornati</strong> — eril çoğul özne → -i. Grupta tek bir erkek bile olsa eril çoğul (-i) kullanılır."},
+    {"id":34,"skill":"accordo","hint":"Kuralı seç:","text":"<em>Avere</em> ile çekilen fiillerde participio genelde nasıl davranır?","options":["Özneyle uyum gösterir","Nesneyle her zaman uyum gösterir","Değişmez, -o ile biter","Her zaman -i eki alır"],"answer":2,"exp":"Avere ile participio <strong>değişmez</strong>: «Anna ha mangiato», «I ragazzi hanno mangiato». Uyum yalnızca essere ile (ve bazı zamir yapılarında) görülür."},
+    {"id":35,"skill":"accordo","hint":"Doğru formu seç:","ctx":"Anna e Luisa = dişil, çoğul","text":"Anna e Luisa si sono <em>___</em> molto. (divertirsi)","options":["divertiti","divertite","divertito","divertita"],"answer":1,"exp":"<strong>Divertite</strong> — dönüşlü fiil essere alır, participio da özneyle uyumludur. Anna ve Luisa dişil çoğul → -e."},
+
+    {"id":36,"skill":"anlam","hint":"Uygun olanı seç:","text":"Hangi zaman ifadesi passato prossimo ile kullanılır?","options":["ogni giorno","di solito","sempre","ieri sera"],"answer":3,"exp":"<strong>Ieri sera</strong> (dün akşam) bitmiş bir zaman noktasıdır. «Ogni giorno», «di solito», «sempre» alışkanlık bildirir ve genelde imperfetto ile kullanılır."},
+    {"id":37,"skill":"anlam","hint":"Anlamı seç:","text":"«Due giorni fa» ne demektir?","options":["İki gün sonra","Her iki günde bir","İki gündür","İki gün önce"],"answer":3,"exp":"<strong>Fa</strong> = «önce». Süre + fa kalıbı: due giorni fa (iki gün önce), un anno fa (bir yıl önce). «Tra due giorni» ise iki gün sonra demektir."},
+    {"id":38,"skill":"anlam","hint":"Doğru açıklamayı seç:","text":"«Sono stato a Milano» cümlesindeki <em>stato</em> hangi fiil(ler)in participio'sudur?","options":["Hem essere hem stare","Sadece stare","Sadece essere","Stabilire"],"answer":0,"exp":"<strong>Essere ve stare</strong> fiillerinin participio'su aynıdır: <strong>stato</strong>. İkisi de essere ile çekilir, bu yüzden «sono stato» hem «oldum» hem «bulundum/kaldım» anlamına gelebilir; bağlam belirler."},
+    {"id":39,"skill":"anlam","hint":"Anlamı seç:","text":"«Non ho ancora finito» ne anlama gelir?","options":["Hiç bitirmedim","Artık bitirmiyorum","Henüz bitirmedim","Neredeyse bitirdim"],"answer":2,"exp":"<strong>Non ... ancora</strong> = «henüz ... değil». «Ancora» kelimesi yardımcı fiil ile participio'nun <em>arasına</em> girer: non ho ancora finito."},
+    {"id":40,"skill":"anlam","hint":"Uygun cevabı seç:","text":"«Che cosa hai fatto ieri?» sorusuna hangi cevap uygundur?","options":["Vado al cinema","Sono andato al cinema","Andavo al cinema","Andrò al cinema"],"answer":1,"exp":"Soru passato prossimo ile sorulmuş, cevap da öyle olmalı: <strong>Sono andato al cinema</strong>. «Vado» şimdiki, «andavo» imperfetto, «andrò» gelecek zamandır."}
+  ],
+
+  "kagit": {
+    "ozet": [
+      "Passato prossimo, İtalyancada geçmişte <b>olup bitmiş</b> olayları anlatmak için kullanılan temel zamandır. Türkçedeki «-dı/-di» ekine karşılık gelir: «Dün sinemaya gittim» = «Ieri sono andato al cinema».",
+      "İki parçadan kurulur: <b>yardımcı fiil</b> (essere ya da avere, şimdiki zamanda çekilir) + <b>participio passato</b> (fiilin geçmiş ortacı). Yani cümlede her zaman iki kelime vardır: «ho mangiato», «sono andato».",
+      "En kritik karar yardımcı fiil seçimidir. <b>Avere</b> varsayılan seçimdir ve nesne alan (geçişli) fiillerde kullanılır: ho letto un libro. <b>Essere</b> ise yer değiştirme ve durum değişimi bildiren fiillerde (andare, venire, partire, arrivare, uscire, entrare, tornare, nascere, morire, rimanere) ve tüm dönüşlü fiillerde kullanılır.",
+      "Essere kullanıldığında participio özneyle <b>uyum gösterir</b>: sono andato (eril tekil), sono andata (dişil tekil), siamo andati (eril çoğul), siamo andate (dişil çoğul). Avere kullanıldığında participio değişmez."
+    ],
+    "kural_kutusu": "UNUTMA: Yardımcı fiil essere ise participio'nun sonu özneye göre değişir (-o / -a / -i / -e). Avere ise participio hiç değişmez, hep -o ile biter. «Maria è andata» ama «Maria ha mangiato».",
+    "tablolar": [
+      {
+        "baslik": "Düzenli participio ekleri",
+        "headers": ["Grup", "Ek", "Örnek fiil", "Participio"],
+        "rows": [
+          ["-ARE", "-ato", "parlare", "parlato"],
+          ["-ARE", "-ato", "guardare", "guardato"],
+          ["-ERE", "-uto", "credere", "creduto"],
+          ["-ERE", "-uto", "vendere", "venduto"],
+          ["-IRE", "-ito", "dormire", "dormito"],
+          ["-IRE", "-ito", "capire", "capito"]
+        ]
+      },
+      {
+        "baslik": "Sık kullanılan düzensiz participio'lar",
+        "headers": ["Fiil", "Participio", "Fiil", "Participio"],
+        "rows": [
+          ["fare", "fatto", "prendere", "preso"],
+          ["dire", "detto", "mettere", "messo"],
+          ["leggere", "letto", "chiudere", "chiuso"],
+          ["scrivere", "scritto", "aprire", "aperto"],
+          ["vedere", "visto", "rimanere", "rimasto"],
+          ["bere", "bevuto", "essere / stare", "stato"]
+        ]
+      },
+      {
+        "baslik": "ESSERE ile çekilen başlıca fiiller",
+        "headers": ["Hareket", "Kalma / durum", "Değişim"],
+        "rows": [
+          ["andare — gitmek", "restare — kalmak", "nascere — doğmak"],
+          ["venire — gelmek", "rimanere — kalmak", "morire — ölmek"],
+          ["partire — yola çıkmak", "stare — bulunmak", "diventare — olmak"],
+          ["arrivare — varmak", "essere — olmak", "crescere — büyümek"],
+          ["uscire / entrare", "—", "tüm dönüşlü fiiller"]
+        ]
+      }
+    ],
+    "alistirmalar": [
+      {
+        "tip": "bosluk",
+        "baslik": "Alıştırma 1: Yardımcı Fiili ve Participio'yu Yaz",
+        "maddeler": [
+          {"q": "Ieri sera io ______ (guardare) un film italiano.", "a": "ho guardato"},
+          {"q": "Luca ______ (venire) alla festa con sua sorella.", "a": "è venuto"},
+          {"q": "Noi ______ (visitare) il museo la settimana scorsa.", "a": "abbiamo visitato"},
+          {"q": "Le mie amiche ______ (uscire) presto ieri.", "a": "sono uscite"},
+          {"q": "Tu ______ (finire) i compiti?", "a": "hai finito"},
+          {"q": "Mio nonno ______ (nascere) a Napoli nel 1940.", "a": "è nato"},
+          {"q": "Voi ______ (perdere) le chiavi di casa?", "a": "avete perso"},
+          {"q": "Maria si ______ (svegliare) alle sei stamattina.", "a": "si è svegliata"}
+        ]
+      },
+      {
+        "tip": "eslestirme",
+        "baslik": "Alıştırma 2: Fiili Participio'suyla Eşleştir",
+        "ciftler": [
+          {"sol": "fare", "sag": "fatto"},
+          {"sol": "scrivere", "sag": "scritto"},
+          {"sol": "aprire", "sag": "aperto"},
+          {"sol": "bere", "sag": "bevuto"},
+          {"sol": "rimanere", "sag": "rimasto"},
+          {"sol": "prendere", "sag": "preso"}
+        ]
+      },
+      {
+        "tip": "ceviri",
+        "baslik": "Alıştırma 3: İtalyancaya Çevir",
+        "maddeler": [
+          {"q": "Dün akşam arkadaşlarımla pizza yedim.", "a": "Ieri sera ho mangiato la pizza con i miei amici."},
+          {"q": "Anna bu sabah erken çıktı.", "a": "Anna è uscita presto stamattina."},
+          {"q": "Çok ilginç bir kitap okuduk.", "a": "Abbiamo letto un libro molto interessante."},
+          {"q": "Kız kardeşlerim Roma'ya gittiler.", "a": "Le mie sorelle sono andate a Roma."},
+          {"q": "Henüz ödevimi bitirmedim.", "a": "Non ho ancora finito i compiti."},
+          {"q": "İki yıl önce Milano'da yaşadım.", "a": "Due anni fa ho vissuto a Milano."}
+        ]
+      },
+      {
+        "tip": "dogru-yanlis",
+        "baslik": "Alıştırma 4: Doğru mu Yanlış mı?",
+        "maddeler": [
+          {"q": "«Andare» fiili passato prossimo'da avere ile çekilir.", "a": false},
+          {"q": "Dönüşlü fiiller her zaman essere alır.", "a": true},
+          {"q": "-ERE ile biten düzenli fiillerin participio eki -ito'dur.", "a": false},
+          {"q": "Essere ile çekilen fiillerde participio özneyle uyum gösterir.", "a": true},
+          {"q": "«Fare» fiilinin participio'su «fatto»dur.", "a": true},
+          {"q": "«Due giorni fa» iki gün sonra demektir.", "a": false}
+        ]
+      }
+    ]
+  }
+}
